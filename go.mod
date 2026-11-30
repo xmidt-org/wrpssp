@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrpssp/v2 instead.
 module github.com/xmidt-org/wrpssp/v2
 
 go 1.26.5
